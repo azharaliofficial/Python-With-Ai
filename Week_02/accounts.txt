@@ -1,0 +1,15 @@
+Name: Ali, Type: Saving, Balance: 5000
+Name: Sara, Type: Current, Balance: 3000
+Name: Ali, Type: Saving, Balance: 6000
+Name: Sara, Type: Current, Balance: 1000
+Total Balance: 7000
+Name: Ali, Type: Saving, Balance: 5000
+Name: Sara, Type: Current, Balance: 3000
+Name: Ali, Type: Saving, Balance: 6000
+Name: Sara, Type: Current, Balance: 1000
+Total Balance: 7000
+Name: Ali, Type: Saving, Balance: 5000
+Name: Sara, Type: Current, Balance: 3000
+Name: Ali, Type: Saving, Balance: 6000
+Name: Sara, Type: Current, Balance: 1000
+Total Balance: 7000
